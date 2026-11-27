@@ -1,3 +1,1 @@
-mar 24 nov 2026, 20:43:56, CET --- ghcr.io/neomediatech/caddy:latest-extra done (image build needed: true)
-mar 24 nov 2026, 20:43:59, CET --- ghcr.io/neomediatech/caddy:latest done (image build needed: true)
-mar 24 nov 2026, 20:44:00, CET --- ghcr.io/neomediatech/caddy:2.11 done (image build needed: true)
+ven 27 nov 2026, 16:19:06, CET --- ghcr.io/neomediatech/caddy:2.11 done (image build needed: true)
